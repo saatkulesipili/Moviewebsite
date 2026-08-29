@@ -111,7 +111,7 @@ These effects are created using CSS properties such as `transform`, `opacity`, a
 
 Here is a short video demonstration of the project:
 
-<video src="./img/movie-website-video.mp4" controls width="800"></video>
+![Project Demo](./img/movie-website-video.gif)
 
 
 ## 📚 My Learning Journey
