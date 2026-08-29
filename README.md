@@ -107,6 +107,13 @@ When the user hovers over a movie card:
 
 These effects are created using CSS properties such as `transform`, `opacity`, and `transition`.
 
+## 🎥 Project Demo
+
+Here is a short video demonstration of the project:
+
+<video src="./img/movie-website-demo.mp4" controls width="800"></video>
+
+
 ## 📚 My Learning Journey
 
 This project is part of my **Frontend Development learning journey**.
